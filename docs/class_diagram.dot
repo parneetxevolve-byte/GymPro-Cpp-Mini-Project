@@ -1,0 +1,32 @@
+digraph GymPro {
+    graph [rankdir=BT, fontname="Helvetica", nodesep=0.5, ranksep=0.7, bgcolor="white", label="GymPro - Class Diagram", labelloc=t, fontsize=20];
+    node  [shape=record, fontname="Helvetica", fontsize=11, style=filled, fillcolor="#F5F5F5", color="#555555"];
+    edge  [fontname="Helvetica", fontsize=10, color="#444444"];
+
+    Member [fillcolor="#E6F1FB", label="{\<\<abstract\>\> Member|- totalWorkouts : int\l- bestLift : float\l- totalVolume : float\l- nextId : int  (static)\l# id : int\l# name : char[40]\l# age : int\l# months : int\l+ totalMembers : int  (static)\l+ gstRate : float  (static)\l|+ calculateFee() = 0\l+ getPlanName() = 0\l+ getPlanCode() = 0\l+ display()  (virtual)\l+ saveRecord()  (virtual)\l+ addWorkout(Workout) / addWorkout(int)\l+ renew(int) / renew(int, char*)\l+ operator==()\l+ getTotalMembers()  (static)\l+ ~Member()  (virtual)\l\<\<friend\>\> compareProgress()\l\<\<friend\>\> operator\<\<()\l}"];
+
+    BasicMember   [label="{BasicMember|+ calculateFee()  Rs.1000 x months\l}"];
+    StudentMember [label="{StudentMember|+ calculateFee()  30% discount\l}"];
+    PremiumMember [label="{PremiumMember|+ calculateFee()  Rs.1500 x months\l+ display()\l}"];
+    Coaching      [fillcolor="#E1F5EE", label="{Coaching|# trainerName : char[30]\l# sessions : int\l# ratePerSession : float\l|+ coachingFee()\l+ showCoaching()\l}"];
+    PTMember      [label="{PTMember|+ calculateFee()  premium + trainer\l+ display()\l+ saveRecord()\l}"];
+
+    Exercise [fillcolor="#FAEEDA", label="{Exercise|- name, sets, reps, weight\l|+ Exercise()\l+ Exercise(name, sets, reps, weight)\l+ getVolume()\l}"];
+    Workout  [fillcolor="#FAEEDA", label="{Workout|- list : Exercise[10]\l- count : int\l- date : char[15]\l|+ operator+=(Exercise)\l+ totalVolume()\l+ heaviestLift()\l}"];
+    Gym      [fillcolor="#EEEDFE", label="{Gym|- members : Member*[50]\l- count : int\l|+ addMember() / removeMember()\l+ findMember()\l+ generateBill()\l+ saveToFile() / loadFromFile()\l+ ~Gym()\l}"];
+    GymException [fillcolor="#FCEBEB", label="{GymException|- message : char[100]\l|+ what()\l}"];
+    stdexception [label="std::exception", fillcolor="white"];
+
+    BasicMember   -> Member [arrowhead=empty];
+    StudentMember -> Member [arrowhead=empty];
+    PremiumMember -> Member [arrowhead=empty];
+    PTMember -> PremiumMember [arrowhead=empty, label=" multilevel"];
+    PTMember -> Coaching      [arrowhead=empty, label=" multiple"];
+    GymException -> stdexception [arrowhead=empty];
+
+    Gym -> Member [arrowhead=odiamond, dir=back, arrowtail=odiamond, label=" has 0..50 (Member*)"];
+    Workout -> Exercise [dir=back, arrowtail=diamond, label=" contains 0..10"];
+    Member -> Workout [style=dashed, arrowhead=open, label=" uses"];
+    Gym -> GymException [style=dashed, arrowhead=open, label=" throws"];
+
+}
