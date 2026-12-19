@@ -1,0 +1,631 @@
+===================== RUN 1 : first run (no saved data) =====================
+
+=============================================
+     GymPro - Gym Membership & Workout Tracker
+=============================================
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 1
+
+  Enter name: Parneet Singh
+  Enter age (14-80): 19
+  Plans: 1. Basic (Rs.1000/month)  2. Student (30% off, age <= 25)
+         3. Premium (Rs.1500/month) 4. Premium + Personal Trainer
+  Choose plan (1-4): 2
+  Months (1-24): 6
+
+  Member registered! ID = 101
+  Fee for 6 month(s): Rs. 4200
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 1
+
+  Enter name: Aarav Mehta
+  Enter age (14-80): 30
+  Plans: 1. Basic (Rs.1000/month)  2. Student (30% off, age <= 25)
+         3. Premium (Rs.1500/month) 4. Premium + Personal Trainer
+  Choose plan (1-4): 2
+  Error: Student plan is only for age 25 and below.
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 1
+
+  Enter name: Aarav Mehta
+  Enter age (14-80): 30
+  Plans: 1. Basic (Rs.1000/month)  2. Student (30% off, age <= 25)
+         3. Premium (Rs.1500/month) 4. Premium + Personal Trainer
+  Choose plan (1-4): 4
+  Months (1-24): 3
+  Trainer name: Coach Raj
+  Trainer sessions (1-30): 8
+
+  Member registered! ID = 102
+  Fee for 3 month(s): Rs. 6900
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 1
+
+  Enter name: Simran Kaur
+  Enter age (14-80): 24
+  Plans: 1. Basic (Rs.1000/month)  2. Student (30% off, age <= 25)
+         3. Premium (Rs.1500/month) 4. Premium + Personal Trainer
+  Choose plan (1-4): 3
+  Months (1-24): 12
+
+  Member registered! ID = 103
+  Fee for 12 month(s): Rs. 18000
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 1
+
+  Enter name: Rohan Verma
+  Enter age (14-80): abc
+  Error: Invalid input! Please enter a number.
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 1
+
+  Enter name: Rohan Verma
+  Enter age (14-80): 35
+  Plans: 1. Basic (Rs.1000/month)  2. Student (30% off, age <= 25)
+         3. Premium (Rs.1500/month) 4. Premium + Personal Trainer
+  Choose plan (1-4): 1
+  Months (1-24): 3
+
+  Member registered! ID = 104
+  Fee for 3 month(s): Rs. 3000
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 2
+
+  ID    Name                Plan            Months  Fee
+  ------------------------------------------------------------
+  101   Parneet Singh       Student         6       Rs. 4200.00
+  102   Aarav Mehta         Premium + PT    3       Rs. 6900.00
+  103   Simran Kaur         Premium         12      Rs. 18000.00
+  104   Rohan Verma         Basic           3       Rs. 3000.00
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 4
+
+  Enter member ID: 101
+  Logging workout for Parneet Singh
+  1. Strength workout   2. Cardio only
+  Choose (1-2): 1
+  Date (DD-MM-YYYY): 19-12-2026
+  How many exercises (1-10)? 3
+  Exercise 1
+    Name: Bench Press
+    Sets: 3
+    Reps: 10
+    Weight in kg (0 for body weight): 40
+  Exercise 2
+    Name: Squat
+    Sets: 4
+    Reps: 8
+    Weight in kg (0 for body weight): 60
+  Exercise 3
+    Name: Deadlift
+    Sets: 3
+    Reps: 5
+    Weight in kg (0 for body weight): 80
+
+  Workout on 19-12-2026 (3 exercises)
+   - Bench Press         3 x 10 @ 40 kg
+   - Squat               4 x 8 @ 60 kg
+   - Deadlift            3 x 5 @ 80 kg
+  Total volume: 4320 kg
+  Workout saved to workout_log.txt
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 4
+
+  Enter member ID: 102
+  Logging workout for Aarav Mehta
+  1. Strength workout   2. Cardio only
+  Choose (1-2): 1
+  Date (DD-MM-YYYY): 20-12-2026
+  How many exercises (1-10)? 2
+  Exercise 1
+    Name: Bench Press
+    Sets: 3
+    Reps: 8
+    Weight in kg (0 for body weight): 50
+  Exercise 2
+    Name: Squat
+    Sets: 3
+    Reps: 6
+    Weight in kg (0 for body weight): -5
+  Error: Value is out of the allowed range.
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 4
+
+  Enter member ID: 102
+  Logging workout for Aarav Mehta
+  1. Strength workout   2. Cardio only
+  Choose (1-2): 1
+  Date (DD-MM-YYYY): 20-12-2026
+  How many exercises (1-10)? 2
+  Exercise 1
+    Name: Bench Press
+    Sets: 3
+    Reps: 8
+    Weight in kg (0 for body weight): 50
+  Exercise 2
+    Name: Squat
+    Sets: 4
+    Reps: 6
+    Weight in kg (0 for body weight): 70
+
+  Workout on 20-12-2026 (2 exercises)
+   - Bench Press         3 x 8 @ 50 kg
+   - Squat               4 x 6 @ 70 kg
+  Total volume: 2880 kg
+  Workout saved to workout_log.txt
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 4
+
+  Enter member ID: 103
+  Logging workout for Simran Kaur
+  1. Strength workout   2. Cardio only
+  Choose (1-2): 2
+  Cardio minutes (1-300): 45
+  Cardio session of 45 minutes logged.
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 3
+
+  Enter member ID: 102
+  ID       : 102
+  Name     : Aarav Mehta
+  Age      : 30
+  Plan     : Premium + PT
+  Months   : 3
+  Workouts : 1 | Best lift: 70 kg | Total volume: 2880 kg
+  Extras   : Steam room, Diet plan
+  Trainer  : Coach Raj (8 sessions x Rs. 300)
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 5
+
+  Enter member ID: 101
+  101|Parneet Singh|19-12-2026|3 exercises|4320 kg
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 6
+
+  Enter member ID: 101
+  Months to add (1-12): 3
+  Have a coupon code? (1 = Yes, 2 = No): 1
+  Enter coupon: NEWYEAR
+  Coupon applied! 1 free month added.
+  Membership renewed for Parneet Singh
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 7
+
+  Enter member ID: 102
+
+  ========== Iron Temple Fitness ==========
+  Member ID : 102
+  Name      : Aarav Mehta
+  Plan      : Premium + PT
+  Fee       : Rs. 6900.00
+  GST (18%) : Rs. 1242.00
+  Total     : Rs. 8142.00
+  =====================================
+  (Bill saved to bill_102.txt)
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 8
+
+  Enter first member ID: 101
+  Enter second member ID: 102
+
+  Progress        Parneet Singh   Aarav Mehta     
+  ------------------------------------------------
+  Workouts        1               1               
+  Best lift (kg)  80              70              
+  Volume (kg)     4320            2880            
+
+  Parneet Singh is ahead in total volume!
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 8
+
+  Enter first member ID: 101
+  Enter second member ID: 101
+  Error: Please choose two different members.
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 999
+  Error: Number is out of the allowed range.
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 9
+
+  Enter member ID to remove: 104
+  Removed: Rohan Verma
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 10
+
+  Total members (static count): 3
+  Basic: 0 | Student: 1 | Premium: 1 | Premium + PT: 1
+  Expected revenue (before GST): Rs. 31900.00
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 0
+
+  3 records saved to members.txt
+  All member records released from memory.
+  Goodbye! Keep training.
+
+===================== RUN 2 : program restarted - data loaded from members.txt =====================
+
+=============================================
+     GymPro - Gym Membership & Workout Tracker
+=============================================
+  3 member records loaded from members.txt
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 2
+
+  ID    Name                Plan            Months  Fee
+  ------------------------------------------------------------
+  101   Parneet Singh       Student         10      Rs. 7000.00
+  102   Aarav Mehta         Premium + PT    3       Rs. 6900.00
+  103   Simran Kaur         Premium         12      Rs. 18000.00
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 10
+
+  Total members (static count): 3
+  Basic: 0 | Student: 1 | Premium: 1 | Premium + PT: 1
+  Expected revenue (before GST): Rs. 31900.00
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 3
+
+  Enter member ID: 103
+  ID       : 103
+  Name     : Simran Kaur
+  Age      : 24
+  Plan     : Premium
+  Months   : 12
+  Workouts : 1 | Best lift: 0 kg | Total volume: 0 kg
+  Extras   : Steam room, Diet plan
+
+------------- MAIN MENU -------------
+  1. Register new member
+  2. View all members
+  3. Search member by ID
+  4. Log a workout
+  5. View workout history
+  6. Renew membership
+  7. Generate bill
+  8. Compare progress of two members
+  9. Remove member
+ 10. Gym statistics
+ 11. Save records to file
+  0. Save and exit
+-------------------------------------
+  Enter your choice: 0
+
+  3 records saved to members.txt
+  All member records released from memory.
+  Goodbye! Keep training.

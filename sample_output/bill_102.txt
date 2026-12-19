@@ -1,0 +1,8 @@
+========== Iron Temple Fitness ==========
+Member ID : 102
+Name      : Aarav Mehta
+Plan      : Premium + PT
+Fee       : Rs. 6900.00
+GST (18%) : Rs. 1242.00
+Total     : Rs. 8142.00
+=====================================
