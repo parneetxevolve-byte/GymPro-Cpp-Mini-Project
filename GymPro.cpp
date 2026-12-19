@@ -70,6 +70,8 @@ int readInt(const char* prompt, int minValue, int maxValue)
     cout << prompt;
     cin >> value;
 
+    if (cin.eof())                        // no keyboard input left
+        throw GymException("No more input available.");
     if (cin.fail())                       // user typed letters
     {
         cin.clear();                      // reset the error state
@@ -90,6 +92,8 @@ float readFloat(const char* prompt, float minValue, float maxValue)
     cout << prompt;
     cin >> value;
 
+    if (cin.eof())
+        throw GymException("No more input available.");
     if (cin.fail())
     {
         cin.clear();
@@ -109,6 +113,8 @@ void readText(const char* prompt, char* buffer, int size)
     cout << prompt;
     cin.getline(buffer, size);
 
+    if (cin.eof())
+        throw GymException("No more input available.");
     if (cin.fail())                       // text was too long
     {
         cin.clear();
@@ -678,7 +684,7 @@ public:
         float total = fee + gst;
 
         char fileName[30];
-        sprintf(fileName, "bill_%d.txt", id);
+        snprintf(fileName, sizeof(fileName), "bill_%d.txt", id);
         ofstream fout(fileName);
         if (!fout)
             throw GymException("Could not create the bill file.");
@@ -988,6 +994,13 @@ int main()
         {
             cout << "  Error: " << e.what() << endl;
             choice = -1;                     // stay in the menu
+
+            if (cin.eof())                   // input stream closed: stop safely
+            {
+                cout << "  Run the program in a terminal to type input." << endl;
+                gym->saveToFile();
+                choice = 0;
+            }
         }
         catch (...)                          // any other unexpected error
         {
